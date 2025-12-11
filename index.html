@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video Landing Page</title>
+<style>
+body { background:#111; margin:0; display:flex; justify-content:center; align-items:center; height:100vh; }
+.container { position:relative; width:360px; }
+video { width:100%; border-radius:10px; background:black; }
+.buttons { position:absolute; bottom:20px; width:100%; text-align:center; }
+button { width:80%; padding:12px; margin:6px 0; background:rgba(255,255,255,0.2); border:none; color:white; font-size:18px; border-radius:8px; cursor:pointer; }
+button:hover { background:rgba(255,255,255,0.4); }
+</style>
+</head>
+<body>
+<div class="container">
+    <video autoplay muted loop playsinline controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    <div class="buttons">
+        <a href="https://iniwarkopemas.com/daftar"><button>DAFTAR</button></a>
+        <a href="https://iniwarkopemas.com/login"><button>LOGIN</button></a>
+        <a href="https://t.me/raffiplay_bot"><button>TELEGRAM</button></a>
+    </div>
+</div>
+</body>
+</html>
